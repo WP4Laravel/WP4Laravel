@@ -1,5 +1,9 @@
 # Changelog
 
+## v4.0.0
+
+Laravel 12 and Corcel 9 are the minimal versions for this package. Corcel 9 requires `wp4laravel/corcel-acf` 0.1.1 or newer.
+
 ## v2.1.1
 
 Fix rendering of `ImageFake` pictures. It tried to get the image size from S3 when `picture.use_aws_storage` was set to `true`. But fake images are not stored in S3.
