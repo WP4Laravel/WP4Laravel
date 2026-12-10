@@ -23,9 +23,9 @@
     },
     "minimum-stability": "stable",
     "require": {
-        "laravel/framework": "^11.0.0",
-        "jgrossi/corcel": "^8.0.0",
-        "wp4laravel/corcel-acf": "~0.1.0"
+        "laravel/framework": "^12.0.0",
+        "jgrossi/corcel": "^9.0.0",
+        "wp4laravel/corcel-acf": "~0.1.1"
     },
     "conflict": {
         "johnpbloch/wordpress": "<5.3"
